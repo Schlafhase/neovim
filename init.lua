@@ -60,7 +60,7 @@ vim.pack.add({
 	gh("mrjones2014/smart-splits.nvim"),
 	gh("mfussenegger/nvim-dap-python"),
 	gh("selimacerbas/markdown-preview.nvim"),
-	gh("selimacerbas/live-server.nvim"),
+	gh("selimacerbas/kitehost.nvim"),
 	gh("jmbuhr/otter.nvim"),
 	gh("wakatime/vim-wakatime"),
 	gh("windwp/nvim-ts-autotag"),
